@@ -1,5 +1,3 @@
-# Design Document: GitHub Contribution Graph Customization Web App
-
 ## Problem Statement
 
 The [GitHub Contributions Calendar](https://grubersjoe.github.io/react-github-calendar/#example-transform-data) react component works great for displaying the github contribution graph on your website. However, there are limitations as it only works with React and customizing the appearance using props can be challenging and unintuitive for some users.
