@@ -56,11 +56,21 @@ Valtown docs on creating an integration to get a GitHub user
 
 
 ### Projects
-[grubersjoe.github.io/react-github-calendar/](https://grubersjoe.github.io/react-github-calendar/) 
+
+**Primary**
+
+[grubersjoe.github.io/react-github-calendar/](https://grubersjoe.github.io/react-github-calendar/)
+
+https://github.com/grubersjoe/react-activity-calendar
+
+https://grubersjoe.github.io/react-activity-calendar/?path=/docs/react-activity-calendar--docs
+
+
+**Other**
 
 [github.com/enpitsuLin/wc-github-graph](https://github.com/enpitsuLin/wc-github-graph) 
 
- [github.com/kylekarpack/react-github-graph](https://github.com/kylekarpack/react-github-graph) 
+[github.com/kylekarpack/react-github-graph](https://github.com/kylekarpack/react-github-graph) 
 
 [github.com/Platane/snk](https://github.com/Platane/snk) 
 
