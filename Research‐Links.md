@@ -6,7 +6,7 @@
 
 
 ## Project Demo Url
-[github-graph-peach.vercel.app/](https://github-graph-peach.vercel.app/) 
+[git-graph.vercel.app/](https://git-graph.vercel.app/) 
 
 
 
