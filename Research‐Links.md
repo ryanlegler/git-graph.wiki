@@ -1,7 +1,7 @@
 
 
 ## Project Repository
-[github.com/ryanlegler/github-graph](https://github.com/ryanlegler/github-graph) 
+[github.com/ryanlegler/git-graph](https://github.com/ryanlegler/git-graph) 
 
 
 
@@ -19,7 +19,7 @@ Also supports a route param of the username
 
 
 ## Vercel Project
-[vercel.com/ryanlegler/github-graph](https://vercel.com/ryanlegler/github-graph) (can't actually share access to this unless we were on vercel teams?)
+[vercel.com/ryanlegler/git-graph](https://vercel.com/ryanlegler/git-graph) (can't actually share access to this unless we were on vercel teams?)
 
 
 
