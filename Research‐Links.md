@@ -22,6 +22,10 @@ Also supports a route param of the username
 [vercel.com/ryanlegler/git-graph](https://vercel.com/ryanlegler/git-graph) (can't actually share access to this unless we were on vercel teams?)
 
 
+## Design
+Figma file can be found [here](https://www.figma.com/file/y1VpCWYhlczOIvHNJjLKm6/GitGraph?type=design&node-id=3%3A81&mode=design&t=w0Gnz8fvsIV2Wg41-1)
+
+
 
 # API Docs
 ### Official Docs
