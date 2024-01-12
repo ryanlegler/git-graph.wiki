@@ -11,10 +11,7 @@
 
 
 Also supports a route param of the username 
-
 [github-graph-peach.vercel.app/ryanlegler](https://github-graph-peach.vercel.app/ryanlegler) 
-
-
 
 
 
@@ -24,6 +21,15 @@ Also supports a route param of the username
 
 ## Design
 Figma file can be found [here](https://www.figma.com/file/y1VpCWYhlczOIvHNJjLKm6/GitGraph?type=design&node-id=3%3A81&mode=design&t=w0Gnz8fvsIV2Wg41-1)
+
+
+## Graph Components
+
+[storybook](https://grubersjoe.github.io/react-activity-calendar/?path=/story/react-activity-calendar--tooltips)
+
+[react-github-calendar](https://grubersjoe.github.io/react-github-calendar/)
+
+[react-activity-calendar](https://github.com/grubersjoe/react-activity-calendar)
 
 
 
@@ -57,17 +63,6 @@ Valtown docs on creating an integration to get a GitHub user
 ### GitHub Contribution Graph Settings
 [docs.github.com/en/account-and-profile/setting-up-and-managing-your-github-profile/managing-contribution-settings-on-your-profile/viewing-contributions-on-your-profile](https://docs.github.com/en/account-and-profile/setting-up-and-managing-your-github-profile/managing-contribution-settings-on-your-profile/viewing-contributions-on-your-profile) 
 
-
-
-### Projects
-
-**Primary**
-
-[grubersjoe.github.io/react-github-calendar/](https://grubersjoe.github.io/react-github-calendar/)
-
-https://github.com/grubersjoe/react-activity-calendar
-
-https://grubersjoe.github.io/react-activity-calendar/?path=/docs/react-activity-calendar--docs
 
 
 **Other**
