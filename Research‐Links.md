@@ -63,6 +63,8 @@ Valtown docs on creating an integration to get a GitHub user
 ### GitHub Contribution Graph Settings
 [docs.github.com/en/account-and-profile/setting-up-and-managing-your-github-profile/managing-contribution-settings-on-your-profile/viewing-contributions-on-your-profile](https://docs.github.com/en/account-and-profile/setting-up-and-managing-your-github-profile/managing-contribution-settings-on-your-profile/viewing-contributions-on-your-profile) 
 
+### GitHub Contributions Chart Generator 
+[Demo](https://github-contributions.vercel.app/)
 
 
 **Other**
