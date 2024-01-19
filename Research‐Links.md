@@ -10,9 +10,13 @@
 
 
 
-Also supports a route param of the username 
-[github-graph-peach.vercel.app/ryanlegler](https://github-graph-peach.vercel.app/ryanlegler) 
+## Also supports a route param of the username
+### Builder
+[git-graph.vercel.app/user/ryanlegler](https://git-graph.vercel.app/user/ryanlegler) 
 
+
+### Embed - supports query params
+[git-graph.vercel.app/embed/ryanlegler](https://git-graph.vercel.app/embed/ryanlegler) 
 
 
 ## Vercel Project
