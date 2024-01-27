@@ -26,6 +26,7 @@
 ## Design
 Figma file can be found [here](https://www.figma.com/file/y1VpCWYhlczOIvHNJjLKm6/GitGraph?type=design&node-id=3%3A81&mode=design&t=w0Gnz8fvsIV2Wg41-1)
 
+[figjam](https://www.figma.com/file/Y1MQyyyUsSxhh8Y3cERV9K/GitGraph-Flows?type=whiteboard&node-id=0%3A1&t=7AevNUn6DBwjRMvc-1)
 
 ## Graph Components
 
